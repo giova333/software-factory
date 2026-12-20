@@ -80,4 +80,3 @@ Code is in `src/`: `triggers.ts` parses events, `pipeline.ts` runs the steps, `h
 
 - **v1** (now): GitHub Actions + Claude Code
 - **v1.1**: Codex and OpenCode
-- **v2**: Kubernetes + Tekton, with skills pulled from an OCI registry
